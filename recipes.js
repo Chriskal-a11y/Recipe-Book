@@ -53,6 +53,18 @@ const RECIPES = [
   advanced:{difficulty:"Medium", ing:[[500,"g","dried chickpeas"],[1,"tsp","baking soda",1],[2,"","onion"],[3,"cloves","garlic"],[1,"","bay leaf"],[1,"sprig","rosemary"],[1,"tsp","ground cumin"],[1,"tsp","smoked paprika"],[2,"tbsp","tahini"],[2,"","lemon"],[1,"bunch","parsley"],[120,"ml","olive oil",1],[null,"","salt and pepper",1]],
     steps:[["The night before, soak the chickpeas. Before cooking, rub them with the baking soda and rinse well.",720,"a"],["Cover with fresh water, bring to the boil and skim off the foam.",10,null,"H:high"],["Slice the onions, toss with 1 tbsp oil and air fry until golden. Add the sliced garlic and cumin for the last 3 minutes.",15,"p","AF:170"],["Add the onions, bay leaf and rosemary to the chickpeas. Simmer until soft.",75,null,"H:low"],["Blend one ladle of chickpeas with the tahini and lemon juice, stir it back in, add the oil and season.",8,null,"H:low"],["Serve with parsley, a pinch of smoked paprika and raw olive oil.",3]]}}},
 
+{ id:"lemon-chickpeas", name:"Lemon chickpeas", nameGr:"Ρεβύθια λεμονάτα", category:"Legumes", meals:["Lunch","Dinner","Meal prep"], keeps:4, single:true,
+  source:"Μπακαλοταβέρνα Σκυλοδήμος (Γαστρονόμος, τεύχος 203)", versions:(v=>({basic:v,intermediate:v,advanced:v}))({difficulty:"Easy",
+  ing:[[500,"g","dried chickpeas"],[1,"","onion"],[3,"","lemon"],[200,"ml","olive oil",1],[null,"","salt and pepper",1]],
+  steps:[["The night before, put the chickpeas in a large bowl and cover them with plenty of cold water.",720,"a"],
+    ["Drain the chickpeas and rinse them. Rub them between your hands under the water so the loose skins come off, and pick out the skins.",5],
+    ["Peel the onion and leave it whole.",1],
+    ["Put the chickpeas in a pot and add cold water to cover them by 3–4 cm. Add the olive oil, the whole onion, 1 tsp salt and some pepper.",2],
+    ["Bring to the boil and skim off any foam.",10,null,"H:high"],
+    ["Lower the heat and simmer, partly covered, until the chickpeas are soft and the liquid is thick. Check from 45 minutes; some chickpeas take over an hour.",45,null,"H:medium-low"],
+    ["Squeeze 1 lemon, stir the juice into the pot and cook 5 more minutes. Taste and add salt if needed.",5,null,"H:medium-low"],
+    ["Take the pot off the heat. Cut the other 2 lemons in half and serve each plate with half a lemon.",2]]})},
+
 { id:"bean-soup", name:"White bean soup", nameGr:"Φασολάδα", category:"Legumes", meals:["Lunch","Dinner","Meal prep"], keeps:4, versions:{
   basic:{difficulty:"Easy", ing:[[500,"g","dried white beans"],[1,"","onion"],[2,"","carrot"],[400,"g","chopped tomatoes (tin)"],[100,"ml","olive oil",1],[null,"","salt and pepper",1]],
     steps:[["The night before, soak the beans in plenty of water.",720,"a"],["Boil the beans for 10 minutes, then drain.",15,null,"H:high"],["Add 2 L fresh water, the chopped onion and carrot rounds. Simmer.",60,null,"H:low"],["Add tomatoes, oil, salt and pepper and simmer until thick.",20,null,"H:low"]]},

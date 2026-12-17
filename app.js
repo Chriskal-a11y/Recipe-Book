@@ -124,10 +124,10 @@ function dish(r){
   const v=r.versions[state.level],a=aheadOf(v),k=state.portions/BASE;
   const main=v.ing.filter(i=>!i[3]),staples=v.ing.filter(i=>i[3]);
   app.innerHTML=`<div class="dish"><button class="back" id="back">← All dishes</button>
-    ${r.mine?'<div class="levels"><div class="mine-note">Your recipe · <a href="#edit-'+r.id+'">Edit</a></div></div>':""}<div class="levels" ${r.mine?"hidden":""}><div class="seg" role="group" aria-label="Version">${LEVELS.map(([k2,l])=>`<button data-level="${k2}" aria-pressed="${k2===state.level}">${l}</button>`).join("")}</div></div>
+    ${r.mine?'<div class="levels"><div class="mine-note">Your recipe · <a href="#edit-'+r.id+'">Edit</a></div></div>':""}<div class="levels" ${r.mine||r.single?"hidden":""}><div class="seg" role="group" aria-label="Version">${LEVELS.map(([k2,l])=>`<button data-level="${k2}" aria-pressed="${k2===state.level}">${l}</button>`).join("")}</div></div>
     <div class="herowrap">${photo(r,"hero")}<label class="photobtn" for="photoin">📷 ${Photos.url(r.id)?"Change photo":"Add your photo"}</label></div>
     ${!Photos.url(r.id)&&STOCK[r.id]?`<p class="credit">Stock photo: <a href="${STOCK[r.id].page}" target="_blank" rel="noopener">${esc(STOCK[r.id].by)}, ${esc(STOCK[r.id].lic)}</a></p>`:""}
-    <div class="title"><div class="label">${esc(r.category)} · ${r.meals.map(esc).join(", ")}</div><h2>${esc(r.name)}</h2><div class="sub">${esc(r.nameGr)}</div></div>
+    <div class="title"><div class="label">${esc(r.category)} · ${r.meals.map(esc).join(", ")}</div><h2>${esc(r.name)}</h2><div class="sub">${esc(r.nameGr)}</div>${r.source?`<div class="sub">From ${esc(r.source)}</div>`:""}</div>
     <div class="facts"><div class="fact"><span class="label">Total time</span><b>${fmtMin(totalMin(v))}</b></div>
       <div class="fact"><span class="label">Calories</span><b>${fmtK(kcalPerPortion(v))}</b><span class="flag">per portion</span></div>
       <div class="fact"><span class="label">Difficulty</span><b>${v.difficulty}</b></div>
